@@ -62,9 +62,8 @@ flowchart LR
 | Project | What it is |
 |---------|-----------|
 | **[directory.disclose.io](https://directory.disclose.io)** | The open **system of record** for disclosure programs and their safe-harbor status. |
-| **[bug-bounty-platforms](https://github.com/disclose/bug-bounty-platforms)** | Every known bug-bounty & VDP platform, in one community-powered list. |
-| **[research-threats](https://github.com/disclose/research-threats)** → [threats.disclose.io](https://threats.disclose.io) | The open archive of **legal threats against good-faith researchers** — a record, so it stops happening. |
-| **[state-of-disclosure](https://github.com/disclose/state-of-disclosure)** | A living one-page snapshot of the whole ecosystem. |
+| **[bug-bounty-platforms](https://github.com/disclose/bug-bounty-platforms)** → [disclose.io/platforms](https://disclose.io/platforms) | Every known bug-bounty & VDP platform, in one community-powered list. |
+| **[research-threats](https://github.com/disclose/research-threats)** → [disclose.io/threats](https://disclose.io/threats) | The open archive of **legal threats against good-faith researchers** — a record, so it stops happening. |
 
 ### 🌐 The movement
 | | |
