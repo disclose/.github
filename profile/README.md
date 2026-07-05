@@ -4,7 +4,7 @@
 
 # The disclose.io Project
 
-### An open, vendor-neutral movement making it safe, simple, and standardized to report a security vulnerability.
+### The open, vendor-neutral infrastructure that powers vulnerability disclosure and security reporting — safe, simple, and standardized for everyone.
 
 <p>
 <a href="https://disclose.io"><img src="https://img.shields.io/badge/home-disclose.io-5B3AB6" alt="disclose.io"></a>
@@ -18,10 +18,11 @@
 
 ---
 
-> **Our vision:** a healthy and ubiquitous Internet immune system.
-> **Our mission:** drive vulnerability-disclosure adoption through **safety, simplicity, and standardization** — so any organization can receive a security report, and any good-faith researcher can send one without fear.
+> **Mission** — Make vulnerability disclosure **safe, simple, and standardized** for everyone. We're the open, vendor-neutral infrastructure that powers disclosure and security reporting.
+>
+> **Vision** — Every organization welcomes good-faith security research under safe harbor, and no researcher risks legal harm for helping.
 
-Vulnerabilities are inevitable; the *response* is what matters. **disclose.io** is a collaborative, vendor-agnostic community of security researchers, legal experts, and program owners building the shared **language**, **tools**, and **open record** that make good-faith disclosure the default — free for anyone, forever.
+Vulnerabilities are inevitable; the *response* is what matters. **disclose.io** is the open-source layer between raw standards (ISO 29147, CISA CVD) and commercial platforms — a vendor-neutral, practitioner-first community of researchers, legal experts, and program owners building the shared **language**, **tools**, and **open record** that make good-faith disclosure the default. Free for anyone, mostly public domain, forever.
 
 ## How it fits together
 
@@ -90,5 +91,5 @@ Every repository is **open source and mostly [CC0](https://creativecommons.org/p
 **[disclose.io](https://disclose.io)** · **[the framework](https://disclose.io/framework/)** · **[community forum](https://community.disclose.io)** · **[@disclose_io](https://twitter.com/disclose_io)**
 
 <div align="center">
-<sub>Making it safe, simple, and rewarding to report a vulnerability. · Started 2018 · Vendor-neutral · Community-run</sub>
+<sub>The infrastructure that powers vulnerability disclosure and security reporting, Internet-wide. · Vendor-neutral · Community-run · Est. 2018</sub>
 </div>
