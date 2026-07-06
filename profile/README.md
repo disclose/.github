@@ -12,6 +12,7 @@
 <a href="https://disclose.io/framework/"><img src="https://img.shields.io/badge/read-the%20framework-5B3AB6" alt="The framework"></a>
 <img src="https://img.shields.io/badge/license-CC0%20%C2%B7%20open%20source-5B3AB6" alt="CC0 / open source">
 <a href="https://twitter.com/disclose_io"><img src="https://img.shields.io/badge/%40disclose__io-follow-5B3AB6" alt="Follow on X"></a>
+<a href="https://www.youtube.com/@discloseio"><img src="https://img.shields.io/badge/YouTube-%40discloseio-5B3AB6" alt="disclose.io on YouTube"></a>
 </p>
 
 </div>
@@ -113,6 +114,37 @@ flowchart LR
 | **[disclose.io](https://disclose.io)** ([website](https://github.com/disclose/website)) | The front door and the framework. |
 | **[community.disclose.io](https://community.disclose.io)** | The forum — where the work gets debated and decided. |
 
+## 🎥 Watch
+
+Talks and explainers on safe harbor, disclosure, and the disclose.io project — subscribe on **[YouTube @discloseio](https://www.youtube.com/@discloseio)**.
+
+<table>
+<tr>
+<td width="50%" align="center">
+<a href="https://www.youtube.com/watch?v=HJPLUqRT_yU"><img src="https://img.youtube.com/vi/HJPLUqRT_yU/mqdefault.jpg" width="320" alt="An intro to disclose.io and hacker safety"></a><br/>
+<b><a href="https://www.youtube.com/watch?v=HJPLUqRT_yU">An intro to disclose.io &amp; hacker safety</a></b><br/>
+<sub>@disclose_io · #HackerCon 2021</sub>
+</td>
+<td width="50%" align="center">
+<a href="https://www.youtube.com/watch?v=0fMrZCcshyc"><img src="https://img.youtube.com/vi/0fMrZCcshyc/mqdefault.jpg" width="320" alt="Hacking the Law: Are Bug Bounties a True Safe Harbor?"></a><br/>
+<b><a href="https://www.youtube.com/watch?v=0fMrZCcshyc">Hacking the Law: Are Bug Bounties a True Safe Harbor?</a></b><br/>
+<sub>Amit Elazari · BSidesSF 2018</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+<a href="https://www.youtube.com/watch?v=IwI-m0dBrUA"><img src="https://img.youtube.com/vi/IwI-m0dBrUA/mqdefault.jpg" width="320" alt="Cybertalks 2017"></a><br/>
+<b><a href="https://www.youtube.com/watch?v=IwI-m0dBrUA">Safe harbor &amp; coordinated disclosure — Cybertalks</a></b><br/>
+<sub>Leonard Bailey · Casey Ellis · Marten Mickos · CyberScoop 2017</sub>
+</td>
+<td width="50%" align="center">
+<a href="https://www.youtube.com/watch?v=Ms1CPV6dnU8"><img src="https://img.youtube.com/vi/Ms1CPV6dnU8/mqdefault.jpg" width="320" alt="Hacking Policy and Policy Hacking keynote"></a><br/>
+<b><a href="https://www.youtube.com/watch?v=Ms1CPV6dnU8">Hacking Policy and Policy Hacking (Keynote)</a></b><br/>
+<sub>Amit Elazari · BSidesSF 2023</sub>
+</td>
+</tr>
+</table>
+
 ## 🙌 Contribute — there's a way in for everyone
 
 **This is a community project, and it only works because people show up.** You don't need to be a lawyer or a hacker to help:
@@ -129,7 +161,7 @@ Every repository is **open source and mostly [CC0](https://creativecommons.org/p
 
 ## Get involved
 
-**[disclose.io](https://disclose.io)** · **[the framework](https://disclose.io/framework/)** · **[community forum](https://community.disclose.io)** · **[@disclose_io](https://twitter.com/disclose_io)**
+**[disclose.io](https://disclose.io)** · **[the framework](https://disclose.io/framework/)** · **[community forum](https://community.disclose.io)** · **[@disclose_io](https://twitter.com/disclose_io)** · **[YouTube](https://www.youtube.com/@discloseio)**
 
 <div align="center">
 <sub>The infrastructure that powers vulnerability disclosure and security reporting, Internet-wide. · Vendor-neutral · Community-run · Est. 2018</sub>
