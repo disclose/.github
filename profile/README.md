@@ -30,16 +30,57 @@ One movement, three connected jobs — the language you adopt, the tools that pu
 
 ```mermaid
 flowchart LR
-    S["📜 STANDARDS<br/><i>dioterms · dioseal · dnssecuritytxt</i>"]:::a
-    T["🛠️ TOOLS<br/><i>policymaker · lookup · extension</i>"]:::b
-    R["🗄️ THE RECORD<br/><i>directory · platforms · threats</i>"]:::c
-    S -->|adopted via| T
-    T -->|new programs| R
-    R -->|evidence informs| S
+    subgraph LANG["📜 THE LANGUAGE"]
+        direction TB
+        HIST["history.disclose.io<br/><i>where the terms came from</i>"]:::a
+        DT["dioterms<br/><i>policy language +<br/>maturity model</i>"]:::a
+        DNS["dnssecuritytxt<br/><i>contacts via DNS</i>"]:::a
+        SEAL["dioseal<br/><i>the mark of adoption</i>"]:::a
+    end
+    subgraph TOOLS["🛠️ THE TOOLS"]
+        direction TB
+        PM["policymaker<br/><i>generate & publish</i>"]:::b
+        LU["lookup.disclose.io<br/><i>any asset → a contact</i>"]:::b
+        EXT["browser extension"]:::b
+        INT["dio-lookup · caido-lookup<br/>· burp-lookup"]:::b
+        STS["diosts<br/><i>security.txt validation</i>"]:::b
+    end
+    subgraph RECORD["🗄️ THE RECORD"]
+        direction TB
+        DIR["directory.disclose.io<br/><i>system of record</i>"]:::c
+        PLAT["bug-bounty-platforms<br/><i>the platform registry</i>"]:::c
+        THR["research-threats<br/><i>when it goes wrong</i>"]:::c
+        STATE["state.disclose.io<br/><i>the scoreboard</i>"]:::c
+    end
+    LANG ~~~ TOOLS
+    TOOLS ~~~ RECORD
+    HIST -.->|documents| DT
+    DT -->|templates power| PM
+    DNS -->|record format| PM
+    DT -->|adoption earns| SEAL
+    PM -->|published programs<br/>get listed| DIR
+    PM -->|what you publish is<br/>what researchers find| LU
+    LU -->|powers| INT
+    EXT -->|deep lookup| LU
+    EXT -->|polls live data| DIR
+    STS -->|security.txt data, in<br/>the record's format| DIR
+    DIR -->|powers| STATE
+    PLAT -->|mapped in| STATE
+    THR -->|mapped in| STATE
+    DT -.->|maturity model<br/>sets the scale| STATE
+    LANG <-.->|evidence flows back:<br/>the threats archive is why<br/>safe harbor exists| RECORD
     classDef a fill:#5B3AB6,stroke:#43289C,color:#fff;
     classDef b fill:#efe9fc,stroke:#5B3AB6,color:#2c2148;
     classDef c fill:#e8f6ef,stroke:#0f7a4f,color:#123f2c;
 ```
+
+**Follow the loop:**
+
+1. **The language.** [history.disclose.io](https://history.disclose.io) records where the terms came from; **[dioterms](https://github.com/disclose/dioterms)** is that language today: CC0 policy templates, safe harbor clauses, and the maturity model. **[dnssecuritytxt](https://github.com/disclose/dnssecuritytxt)** standardizes contacts in DNS, and the **[dioseal](https://github.com/disclose/dioseal)** is the visible mark of adoption.
+2. **Publish it.** **[policymaker](https://policymaker.disclose.io)** turns the language into a live policy, `security.txt`, and DNS record in minutes. Publish, fly the seal, and [list your program in the directory](https://directory.disclose.io).
+3. **Find it.** What organizations publish is what researchers find: **[lookup](https://lookup.disclose.io)** resolves any asset to its disclosure contact, in the browser through the **[extension](https://github.com/disclose/chrome-extension-v2)** (live from the directory) and in recon pipelines through **[dio-lookup](https://github.com/disclose/dio-lookup)**, **[caido-lookup](https://github.com/disclose/caido-lookup)**, and **[burp-lookup](https://github.com/disclose/burp-lookup)**. **[diosts](https://github.com/disclose/diosts)** validates `security.txt` at Internet scale.
+4. **Keep score.** The **[directory](https://directory.disclose.io)** is the system of record; **[bug-bounty-platforms](https://disclose.io/platforms)** and **[research-threats](https://disclose.io/threats)** keep the platform registry and the cautionary record; [state.disclose.io](https://state.disclose.io), powered by the directory, grades the whole ecosystem against the maturity model.
+5. **Close the loop.** Every entry in the threats archive is a reason the safe-harbor language exists, and the scoreboard shows the movement what to sharpen next. [disclose.io](https://disclose.io) explains the framework; [community.disclose.io](https://community.disclose.io) is where it gets decided.
 
 ## The ecosystem
 
@@ -49,6 +90,7 @@ flowchart LR
 | **[dioterms](https://github.com/disclose/dioterms)** | The canonical, CC0, lawyer-reviewed **policy language** — VDP, bug bounty, safe harbor, regional variants — plus the **diostatus** L0–L5 maturity model. |
 | **[dioseal](https://github.com/disclose/dioseal)** | The recognizable **seal** that tells researchers a program welcomes them, and tells customers it takes security seriously. |
 | **[dnssecuritytxt](https://github.com/disclose/dnssecuritytxt)** | A standard for publishing your **security contact via DNS TXT records** — discoverable before a researcher even loads your site. |
+| **[history.disclose.io](https://history.disclose.io)** ([repo](https://github.com/disclose/history.disclose.io)) | The sourced **provenance of the terms**: where the language came from, traced and cited back to its earliest ancestors. |
 
 ### 🛠️ Tools — publish, find, verify
 | Project | What it is |
