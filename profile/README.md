@@ -58,12 +58,12 @@ flowchart LR
     DT -->|templates power| PM
     DNS -->|record format| PM
     DT -->|adoption earns| SEAL
-    PM -->|published programs<br/>get listed| DIR
+    PM -->|publish, then list<br/>your program| DIR
     PM -->|what you publish is<br/>what researchers find| LU
     LU -->|powers| INT
     EXT -->|deep lookup| LU
     EXT -->|polls live data| DIR
-    STS -->|security.txt data, in<br/>the record's format| DIR
+    STS -.->|validates security.txt,<br/>in the record's format| DIR
     DIR -->|powers| STATE
     PLAT -->|mapped in| STATE
     THR -->|mapped in| STATE
