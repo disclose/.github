@@ -42,7 +42,7 @@ flowchart LR
         PM["policymaker<br/><i>generate & publish</i>"]:::b
         LU["lookup.disclose.io<br/><i>any asset → a contact</i>"]:::b
         EXT["browser extension"]:::b
-        INT["dio-lookup · caido-lookup<br/>· burp-lookup"]:::b
+        INT["dio-lookup · caido-lookup<br/>· burp-lookup · zap-lookup<br/>· nuclei-templates"]:::b
         STS["diosts<br/><i>security.txt validation</i>"]:::b
     end
     subgraph RECORD["🗄️ THE RECORD"]
@@ -78,7 +78,7 @@ flowchart LR
 
 1. **The language.** [history.disclose.io](https://history.disclose.io) records where the terms came from; **[dioterms](https://github.com/disclose/dioterms)** is that language today: CC0 policy templates, safe harbor clauses, and the maturity model. **[dnssecuritytxt](https://github.com/disclose/dnssecuritytxt)** standardizes contacts in DNS, and the **[dioseal](https://github.com/disclose/dioseal)** is the visible mark of adoption.
 2. **Publish it.** **[policymaker](https://policymaker.disclose.io)** turns the language into a live policy, `security.txt`, and DNS record in minutes. Publish, fly the seal, and [list your program in the directory](https://directory.disclose.io).
-3. **Find it.** What organizations publish is what researchers find: **[lookup](https://lookup.disclose.io)** resolves any asset to its disclosure contact, in the browser through the **[extension](https://github.com/disclose/chrome-extension-v2)** (live from the directory) and in recon pipelines through **[dio-lookup](https://github.com/disclose/dio-lookup)**, **[caido-lookup](https://github.com/disclose/caido-lookup)**, and **[burp-lookup](https://github.com/disclose/burp-lookup)**. **[diosts](https://github.com/disclose/diosts)** validates `security.txt` at Internet scale.
+3. **Find it.** What organizations publish is what researchers find: **[lookup](https://lookup.disclose.io)** resolves any asset to its disclosure contact, in the browser through the **[extension](https://github.com/disclose/chrome-extension-v2)** (live from the directory) and in recon pipelines and proxies through **[dio-lookup](https://github.com/disclose/dio-lookup)**, **[caido-lookup](https://github.com/disclose/caido-lookup)**, **[burp-lookup](https://github.com/disclose/burp-lookup)**, **[zap-lookup](https://github.com/disclose/zap-lookup)**, and **[nuclei-templates](https://github.com/disclose/nuclei-templates)**. **[diosts](https://github.com/disclose/diosts)** validates `security.txt` at Internet scale.
 4. **Keep score.** The **[directory](https://directory.disclose.io)** is the system of record; **[bug-bounty-platforms](https://disclose.io/platforms)** and **[research-threats](https://disclose.io/threats)** keep the platform registry and the cautionary record; [state.disclose.io](https://state.disclose.io), powered by the directory, grades the whole ecosystem against the maturity model.
 5. **Close the loop.** Every entry in the threats archive is a reason the safe-harbor language exists, and the scoreboard shows the movement what to sharpen next. [disclose.io](https://disclose.io) explains the framework; [community.disclose.io](https://community.disclose.io) is where it gets decided. And when you need the whole ecosystem in one place, **[go.disclose.io](https://go.disclose.io)** puts every property, repo, and install surface on a single page.
 
@@ -96,16 +96,17 @@ flowchart LR
 | Project | What it is |
 |---------|-----------|
 | **[policymaker](https://github.com/disclose/policymaker)** → [policymaker.disclose.io](https://policymaker.disclose.io) | Generate a complete VDP, safe-harbor clause, `security.txt` and DNS Security TXT in minutes — no lawyer required. |
-| **[lookup.disclose.io](https://lookup.disclose.io)** | Turn any asset (domain, IP, package, repo…) into a **security-disclosure contact**. CLI & IDE plugins: [dio-lookup](https://github.com/disclose/dio-lookup) · [caido-lookup](https://github.com/disclose/caido-lookup) · [burp-lookup](https://github.com/disclose/burp-lookup). |
+| **[lookup.disclose.io](https://lookup.disclose.io)** | Turn any asset (domain, IP, package, repo…) into a **security-disclosure contact**. CLI & IDE plugins: [dio-lookup](https://github.com/disclose/dio-lookup) · [caido-lookup](https://github.com/disclose/caido-lookup) · [burp-lookup](https://github.com/disclose/burp-lookup) · [zap-lookup](https://github.com/disclose/zap-lookup) · [nuclei-templates](https://github.com/disclose/nuclei-templates). |
 | **[diosts](https://github.com/disclose/diosts)** | A Go scraper that validates `security.txt` files at Internet scale. |
 | **[chrome-extension-v2](https://github.com/disclose/chrome-extension-v2)** | See any website's disclosure posture — safe harbor, VDP, maturity — at a glance from your toolbar. |
 
 ### 🗄️ Data & the record — the open evidence base
 | Project | What it is |
 |---------|-----------|
-| **[directory.disclose.io](https://directory.disclose.io)** | The open **system of record** for disclosure programs and their safe-harbor status. |
+| **[directory.disclose.io](https://directory.disclose.io)** ([diodb](https://github.com/disclose/diodb)) | The open **system of record** for disclosure programs and their safe-harbor status. |
 | **[bug-bounty-platforms](https://github.com/disclose/bug-bounty-platforms)** → [disclose.io/platforms](https://disclose.io/platforms) | Every known bug-bounty & VDP platform, in one community-powered list. |
 | **[research-threats](https://github.com/disclose/research-threats)** → [disclose.io/threats](https://disclose.io/threats) | The open archive of **legal threats against good-faith researchers** — a record, so it stops happening. |
+| **[state.disclose.io](https://state.disclose.io)** ([state-of-disclosure](https://github.com/disclose/state-of-disclosure)) | The living **scoreboard**: ~27,500 organisations graded against the maturity model. |
 
 ### 🌐 The movement
 | | |
