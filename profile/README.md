@@ -80,7 +80,7 @@ flowchart LR
 2. **Publish it.** **[policymaker](https://policymaker.disclose.io)** turns the language into a live policy, `security.txt`, and DNS record in minutes. Publish, fly the seal, and [list your program in the directory](https://directory.disclose.io).
 3. **Find it.** What organizations publish is what researchers find: **[lookup](https://lookup.disclose.io)** resolves any asset to its disclosure contact, in the browser through the **[extension](https://github.com/disclose/chrome-extension-v2)** (live from the directory) and in recon pipelines through **[dio-lookup](https://github.com/disclose/dio-lookup)**, **[caido-lookup](https://github.com/disclose/caido-lookup)**, and **[burp-lookup](https://github.com/disclose/burp-lookup)**. **[diosts](https://github.com/disclose/diosts)** validates `security.txt` at Internet scale.
 4. **Keep score.** The **[directory](https://directory.disclose.io)** is the system of record; **[bug-bounty-platforms](https://disclose.io/platforms)** and **[research-threats](https://disclose.io/threats)** keep the platform registry and the cautionary record; [state.disclose.io](https://state.disclose.io), powered by the directory, grades the whole ecosystem against the maturity model.
-5. **Close the loop.** Every entry in the threats archive is a reason the safe-harbor language exists, and the scoreboard shows the movement what to sharpen next. [disclose.io](https://disclose.io) explains the framework; [community.disclose.io](https://community.disclose.io) is where it gets decided.
+5. **Close the loop.** Every entry in the threats archive is a reason the safe-harbor language exists, and the scoreboard shows the movement what to sharpen next. [disclose.io](https://disclose.io) explains the framework; [community.disclose.io](https://community.disclose.io) is where it gets decided. And when you need the whole ecosystem in one place, **[go.disclose.io](https://go.disclose.io)** puts every property, repo, and install surface on a single page.
 
 ## The ecosystem
 
@@ -112,6 +112,7 @@ flowchart LR
 |-|-|
 | **[disclose.io](https://disclose.io)** ([website](https://github.com/disclose/website)) | The front door and the framework. |
 | **[community.disclose.io](https://community.disclose.io)** | The forum — where the work gets debated and decided. |
+| **[go.disclose.io](https://go.disclose.io)** 🆕 | **Everything we make, on one page:** every live property, public repo, install surface, and social account. |
 
 ## 🙌 Contribute — there's a way in for everyone
 
